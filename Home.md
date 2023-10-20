@@ -2,4 +2,4 @@
 ***
 
 # Spis treści
-> ## 1. Jak obliczamy ceny paliw?
+## 1. Jak obliczamy ceny paliw?
